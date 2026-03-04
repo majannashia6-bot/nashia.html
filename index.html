@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Cordova Public College - BSIT 1-C Official Portal</title>
+     <style>
+         * {
+             margin: 0;
+             padding: 0;
+             box-sizing: border-box;
+             font-family: 'Arial', sans-serif;
+         }
+         /* Semantic Section Styling */
+         header {
+             background-color: #002D62;
+             color: #FFFFFF;
+             padding: 25px 15px;
+             text-align: center;
+         }
+         nav {
+             background-color: #F5F5F5;
+             border-bottom: 2px solid #002D62;
+             padding: 12px 0;
+             text-align: center;
+         }
+         nav a {
+             color: #002D62;
+             text-decoration: none;
+             font-weight: 600;
+             margin: 0 18px;
+             transition: color 0.3s;
+         }
+         nav a:hover {
+             color: #0066CC;
+         }
+         main {
+             max-width: 1300px;
+             margin: 25px auto;
+             padding: 0 20px;
+         }
+         section {
+             margin-bottom: 35px;
+             padding: 22px;
+             border: 1px solid #E0E0E0;
+             border-radius: 10px;
+             box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+         }
+         footer {
+             background-color: #002D62;
+             color: #FFFFFF;
+             text-align: center;
+             padding: 20px;
+             margin-top: 30px;
+         }
+         /* Text & Heading Styling */
+         h1 {
+             font-size: 24px;
+             margin-bottom: 5px;
+         }
+         h2 {
+             color: #002D62;
+             font-size: 20px;
+             margin-bottom: 18px;
+             padding-bottom: 8px;
+             border-bottom: 2px solid #002D62;
+         }
+         h3 {
+             font-size: 16px;
+             margin: 5px 0;
+             font-weight: normal;
+         }
+         .college-info {
+             margin-bottom: 10px;
+         }
+         .student-info {
+             margin: 10px 0 15px 0;
+             font-size: 15px;
+             line-height: 1.6;
+         }
+         /* List Styling */
+         ol, ul {
+             margin-left: 28px;
+             margin-bottom: 20px;
+             line-height: 1.8;
+         }
+         ol li {
+             font-weight: 500;
+         }
+         ul li {
+             list-style-type: square;
+         }
+         /* Table Styling */
+         table {
+             width: 100%;
+             border-collapse: collapse;
+             margin-top: 12px;
+             font-size: 14px;
+         }
+         th, td {
+             border: 1px solid #CCCCCC;
+             padding: 10px 8px;
+             text-align: left;
+             vertical-align: middle;
+         }
+         th {
+             background-color: #002D62;
+             color: #FFFFFF;
+             font-weight: 600;
+         }
+         tbody tr:nth-child(even) {
+             background-color: #F9F9F9;
+         }
+         tfoot {
+             background-color: #E8F4FF;
+             font-weight: 600;
+         }
+         .schedule-notes {
+             margin-top: 10px;
+             font-size: 13px;
+             color: #555555;
+             font-style: italic;
+         }
+         /* Logo Container */
+         .logo-row {
+             display: flex;
+             justify-content: center;
+             align-items: center;
+             gap: 25px;
+             margin-bottom: 10px;
+         }
+         .logo-row img {
+             height: 65px;
+             width: auto;
+         }
+     </style>
+ </head>
+ <body>
+     <!-- SEMANTIC HEADER -->
+     <header>
+         <div class="logo-row">
+             <img src="philippine-seal.png" alt="Republic of the Philippines Official Seal">
+             <img src="cordova-college-seal.png" alt="Cordova Public College Official Seal">
+         </div>
+         <div class="college-info">
+             <h1>REPUBLIC OF THE PHILIPPINES</h1>
+             <h3>Province of Cebu • Municipality of Cordova</h3>
+             <h1>CORDOVA PUBLIC COLLEGE</h1>
+         </div>
+     </header>
+     <!-- NAVIGATION MENU -->
+     <nav>
+         <a href="#class-schedule">Class Schedule</a>
+         <a href="#grade-table">Student Grades</a>
+         <a href="#about">About</a>
+     </nav>
+     <!-- SEMANTIC MAIN CONTENT -->
+     <main>
+         <!-- CLASS SCHEDULE SECTION -->
+         <section id="class-schedule">
+             <h2>BSIT 1-C CLASS SCHEDULE (First Semester, AY 2025-2026)</h2>
+             
+             <!-- ORDERED LIST: Course Categories -->
+             <h4>Course Groupings</h4>
+             <ol>
+                 <li>General Education Core Subjects</li>
+                 <li>Information Technology Fundamental Courses</li>
+                 <li>Physical Education & NSTP</li>
+                 <li>Communication & Language Courses</li>
+             </ol>
+             <!-- UNORDERED LIST: Important Reminders -->
+             <h4>Class Guidelines</h4>
+             <ul>
+                 <li>Set A uses physical classrooms; Set B uses online platforms (via college LMS)</li>
+                 <li>Bring required materials (laptop, textbooks) for lab sessions</li>
+                 <li>Attendance is mandatory (minimum 80% to take exams)</li>
+                 <li>Office hours: Mon-Fri, 2:30 PM - 4:00 PM (BSIT Department Office, Room 205)</li>
+             </ul>
+             <!-- STRUCTURED TABLE: Updated Class Schedule -->
+             <h4>Detailed Weekly Schedule</h4>
+             <table>
+                 <thead>
+                     <tr>
+                         <th>CLASS CODE</th>
+                         <th>SUBJECT CODE</th>
+                         <th>DESCRIPTIVE TITLE</th>
+                         <th>TIME</th>
+                         <th>DAYS</th>
+                         <th>ROOM (SET A)</th>
+                         <th>ROOM (SET B)</th>
+                         <th>UNITS</th>
+                         <th>INSTRUCTOR</th>
+                     </tr>
+                 </thead>
+                 <tbody>
+                     <tr>
+                         <td></td><td>PATHFIT 1</td><td>MOVEMENT COMPETENCY TRAINING</td><td>11:00-12:30 NN</td><td>MW</td><td>201</td><td>ONLINE</td><td>2</td><td>C. ANDALES</td>
+                     </tr>
+                     <tr>
+                         <td></td><td>COMP 1</td><td>INTRODUCTION TO COMPUTING</td><td>8:00-9:30 AM</td><td>MW</td><td>LAB 3</td><td>LAB 3</td><td>3</td><td>B. EMPACES</td>
+                     </tr>
+                     <tr>
+                         <td></td><td>PROG 1</td><td>COMPUTER PROGRAMMING 1</td><td>9:00-10:00 AM</td><td>MW</td><td>LAB 3</td><td>LAB 1</td><td>3</td><td>I. EDA</td>
+                     </tr>
+                     <tr>
+                         <td></td><td>GE 1</td><td>MATHEMATICS IN THE MODERN WORLD</td><td>10:00-11:30 AM</td><td>MWF</td><td>301</td><td>ONLINE</td><td>3</td><td>J. CADUNGOG</td>
+                     </tr>
+                     <tr>
+                         <td></td><td>MATH</td><td>PRE-CALCULUS</td><td>1:00-2:30 PM</td><td>MWF</td><td>202</td><td>ONLINE</td><td>3</td><td>J. YAGONG</td>
+                     </tr>
+                     <tr>
+                         <td></td><td>OPT</td><td>OFFICE PRODUCTIVITY TOOLS</td><td>7:30-8:30 AM</td><td>MWF</td><td>LAB 2</td><td>LAB 22</td><td>3</td><td>L. LEONIZO</td>
+                     </tr>
+                     <tr>
+                         <td></td><td>FIL 1</td><td>SINING NG KOMUNIKASYON</td><td>7:00-8:30 AM</td><td>TH</td><td>301</td><td>ONLINE</td><td>3</td><td>E. ANDO</td>
+                     </tr>
+                     <tr>
+                         <td></td><td>NSTP 1</td><td>NATIONAL SERVICE TRAINING PROGRAM 1</td><td>10:00-11:30 AM</td><td>TTH</td><td>301</td><td>ONLINE</td><td>3</td><td>L. PAQUIBOT</td>
+                     </tr>
+                     <tr>
+                         <td></td><td>GE 2</td><td>UNDERSTANDING THE SELF</td><td>8:30-10:00 AM</td><td>TTH</td><td>303</td><td>ONLINE</td><td>3</td><td>M. YAGONG</td>
+                     </tr>
+                 </tbody>
+                 <tfoot>
+                     <tr>
+                         <td colspan="7">TOTAL UNITS</td>
+                         <td>26</td>
+                         <td></td>
+                     </tr>
+                     <tr>
+                         <td colspan="9">PREPARED BY: NICASIO P. AMOIN JR., MIT | BSIT Chairperson</td>
+                     </tr>
+                 </tfoot>
+             </table>
+             <p class="schedule-notes">*Set assignments are based on student enrollment batch; confirm with the BSIT department for your set.</p>
+         </section>
+         <!-- STUDENT GRADE TABLE SECTION -->
+         <section id="grade-table">
+             <h2>BSIT 1-C STUDENT GRADE SHEET (First Semester, AY 2025-2026)</h2>
+             <div class="student-info">
+                 <p><strong>STUDENT NAME:</strong> NASHIA SALADO MAJAN</p>
+                 <p><strong>STUDENT ID:</strong> 20250333</p>
+                 <p><strong>PROGRAM/YEAR:</strong> Bachelor of Science in Information Technology - 1st Year</p>
+                 <p><strong>SEMESTRAL AVERAGE:</strong> 1.89</p>
+             </div>
+             <!-- COMPLIANT GRADE TABLE WITH <THEAD>, <TBODY>, <TFOOT> -->
+             <table>
+                 <thead>
+                     <tr>
+                         <th>DESCRIPTIVE TITLE</th>
+                         <th>FINAL GRADE</th>
+                         <th>UNITS ENROLLED</th>
+                         <th>UNITS EARNED</th>
+                         <th>REMARKS</th>
+                         <th>INSTRUCTOR</th>
+                     </tr>
+                 </thead>
+                 <tbody>
+                     <tr>
+                         <td>Sining ng Komunikasyon</td><td>1.7</td><td>3</td><td>3</td><td>Passed</td><td>Mr. Emmanuel Ando</td>
+                     </tr>
+                     <tr>
+                         <td>Mathematics in the Modern World</td><td>1.3</td><td>3</td><td>3</td><td>Passed</td><td>Ms. Jenysel Cadungog</td>
+                     </tr>
+                     <tr>
+                         <td>Understanding the Self</td><td>2.2</td><td>3</td><td>3</td><td>Passed</td><td>Ms. Mariz Yagong</td>
+                     </tr>
+                     <tr>
+                         <td>National Service Training Program 1</td><td>2.0</td><td>3</td><td>3</td><td>Passed</td><td>Mr. Leo Francis James Paquibot</td>
+                     </tr>
+                     <tr>
+                         <td>Movement Competency Training</td><td>1.7</td><td>2</td><td>2</td><td>Passed</td><td>Ms. Charisma Andales</td>
+                     </tr>
+                     <tr>
+                         <td>Computer Programming 1</td><td>2.1</td><td>3</td><td>3</td><td>Passed</td><td>Ms. Irene Eda</td>
+                     </tr>
+                     <tr>
+                         <td>Office Productivity Tools</td><td>2.0</td><td>3</td><td>3</td><td>Passed</td><td>Mr. Lourenze Leonizo</td>
+                     </tr>
+                     <tr>
+                         <td>Pre-Calculus for Non-STEM (Algebra and Trigonometry)</td><td>1.9</td><td>3</td><td>3</td><td>Passed</td><td>Mr. Jordan Yagong</td>
+                     </tr>
+                     <tr>
+                         <td>Introduction to Computing</td><td>2.2</td><td>3</td><td>3</td><td>Passed</td><td>Mr. Bernie Empaces</td>
+                     </tr>
+                 </tbody>
+                 <tfoot>
+                     <tr>
+                         <td colspan="2"><strong>OVERALL SUMMARY</strong></td>
+                         <td><strong>26</strong></td>
+                         <td><strong>26</strong></td>
+                         <td colspan="2"><strong>All Subjects Passed</strong></td>
+                     </tr>
+                     <tr>
+                         <td colspan="6"><em>Average calculated using weighted unit-based grading system</em></td>
+                     </tr>
+                 </tfoot>
+             </table>
+         </section>
+         <!-- ABOUT SECTION (BONUS FOR COMPLETENESS) -->
+         <section id="about">
+             <h2>About Cordova Public College BSIT Program</h2>
+             <p>The Bachelor of Science in Information Technology program aims to develop competent IT professionals equipped with skills in software development, system administration, and digital innovation. The program adheres to CHED standards and emphasizes hands-on training to prepare students for industry demands.</p>
+         </section>
+     </main>
+     <!-- SEMANTIC FOOTER -->
+     <footer>
+         <p>Cordova Public College | Poblacion, Cordova, Cebu 6017 Philippines</p>
+         <p>Telephone: (032) 491-2345 | Email: bsit@cordovapubliccollege.edu.ph</p>
+         <p>&copy; 2025 Cordova Public College. All Rights Reserved.</p>
+     </footer>
+ </body>
+ </html>
